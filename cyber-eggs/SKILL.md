@@ -1,6 +1,6 @@
 # 赛博鸡蛋 Cyber Eggs — Account Benefit Claiming
 
-> AI 代领免费资源防翻车手册 / A field guide for AI agents claiming free-tier benefits without breaking the claim. Version 1.0.0
+> AI 代领免费资源防翻车手册 / A field guide for AI agents claiming free-tier benefits without breaking the claim. Version 1.0.1
 
 ## Map the whole claim before anyone logs in
 
@@ -61,3 +61,10 @@
 - Ask the user to confirm the full benefit list and any account binding they are willing to do before the first login, so one session covers the whole claim.
 
 - When the user is already logged in on their own device, ask for a screenshot of the balance page instead of opening a second login flow just to read a number.
+
+## Stop and alert the user at human verification
+
+- When a CAPTCHA, slider puzzle, SMS code, face check or any verification only the user can pass appears, stop immediately and alert the user. Do not attempt to solve, bypass or retry around it.
+- The alert names the site, the exact verification type, and what the user needs to do. If the user may not see the main chat, use their backup channel (for example a messaging bot) to call them.
+- Keep the page exactly as it is while waiting. Refreshing or navigating away can invalidate the verification session and force a restart.
+- After the user passes it, confirm the page moved forward before continuing the claim. One verification passed does not prove the claim succeeded; verify the benefit separately.
