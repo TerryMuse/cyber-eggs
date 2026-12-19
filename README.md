@@ -60,9 +60,25 @@ Drop `cyber-eggs/SKILL.md` into your agent's skills directory. Compatible with M
 
 ## 版本 / Versions
 
-见 [CHANGELOG.md](CHANGELOG.md)。当前版本 **v1.0.1**（2026-12-19）。
+当前版本 **v1.0.1**（2026-12-19）。完整历史见 [CHANGELOG.md](CHANGELOG.md)。
 
-See [CHANGELOG.md](CHANGELOG.md). Current version **v1.0.1** (2026-12-19).
+### v1.0.1 更新内容
+- 新增：遇到人机验证/滑块/短信/人脸等过不了的验证，立即停下弹提示叫用户本人过，不硬闯不绕过
+- 等待时保持页面不动，刷新会让验证作废
+- 用户可能看不到主聊天时，用备用通道（如微信机器人）叫人
+
+### v1.0.0 更新内容
+- 首个公开版本：领取前摸清、一次性步骤只点一次、登录卡防坑、窗口时效管理、逐项验收到账
+
+Current version **v1.0.1** (2026-12-19). Full history in [CHANGELOG.md](CHANGELOG.md).
+
+### What's new in v1.0.1
+- Added: stop and alert the user at human verification (CAPTCHA, slider, SMS, face check); never solve or bypass it
+- Keep the page untouched while waiting; refreshing invalidates the verification session
+- Use a backup channel (e.g. a messaging bot) if the user may miss the main chat
+
+### What's new in v1.0.0
+- First public release: map the claim first, one-time steps exactly once, login-card pitfalls, window expiry management, per-benefit verification
 
 ## 来源 / Origin
 
