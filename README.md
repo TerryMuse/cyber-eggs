@@ -3,7 +3,7 @@
 **AI 代领免费资源防翻车手册**
 **A field guide for AI agents claiming free-tier benefits without breaking the claim**
 
-[![Version](https://img.shields.io/badge/version-1.0.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.1-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 ---
@@ -60,9 +60,9 @@ Drop `cyber-eggs/SKILL.md` into your agent's skills directory. Compatible with M
 
 ## 版本 / Versions
 
-见 [CHANGELOG.md](CHANGELOG.md)。当前版本 **v1.0.0**（2026-12-19）。
+见 [CHANGELOG.md](CHANGELOG.md)。当前版本 **v1.0.1**（2026-12-19）。
 
-See [CHANGELOG.md](CHANGELOG.md). Current version **v1.0.0** (2026-12-19).
+See [CHANGELOG.md](CHANGELOG.md). Current version **v1.0.1** (2026-12-19).
 
 ## 来源 / Origin
 

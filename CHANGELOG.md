@@ -1,5 +1,10 @@
 # 版本说明 / Changelog
 
+## v1.0.1 — 2026-12-19
+
+- 新增：遇到人机验证/滑块/短信/人脸等过不了的验证，立即停下弹提示叫用户本人过，不硬闯不绕过；等待时保持页面不动；用户可能看不到主聊天时用备用通道叫人
+  Added: stop and alert the user at human verification (CAPTCHA, slider, SMS, face check); never solve or bypass it; keep the page untouched while waiting; use a backup channel if the user may miss the main chat
+
 ## v1.0.0 — 2026-12-19
 
 首个公开版本。First public release.
